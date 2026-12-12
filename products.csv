@@ -1,0 +1,31 @@
+id,nombre,feature1,feature2,feature3,label
+1,Audifonos,7.7,7.5,5.8,Tecnologia
+2,Mouse,7.7,6.1,5.8,Tecnologia
+3,Teclado,9.1,7.4,7.0,Tecnologia
+4,Monitor,8.2,7.4,6.2,Tecnologia
+5,Parlante,6.3,7.9,6.5,Tecnologia
+6,Webcam,8.5,5.3,4.3,Tecnologia
+7,Notebook,7.1,6.5,6.3,Tecnologia
+8,Tablet,8.0,7.5,5.4,Tecnologia
+9,Smartwatch,8.3,7.4,5.3,Tecnologia
+10,Cargador,9.7,7.6,7.2,Tecnologia
+11,Lampara,3.4,5.3,2.7,Hogar
+12,Cojin,3.9,6.6,3.2,Hogar
+13,Sarten,3.6,5.0,2.5,Hogar
+14,Hervidor,5.2,5.2,3.2,Hogar
+15,Toalla,4.4,4.5,3.0,Hogar
+16,Reloj pared,5.3,4.0,2.7,Hogar
+17,Florero,3.9,5.2,3.5,Hogar
+18,Alfombra,3.9,4.5,3.8,Hogar
+19,Tazon,4.7,6.9,4.4,Hogar
+20,Repisa,4.4,6.1,1.7,Hogar
+21,Balon,6.6,3.4,7.5,Deportes
+22,Mancuerna,4.7,3.0,7.5,Deportes
+23,Bicicleta,7.3,2.0,6.5,Deportes
+24,Raqueta,6.2,5.4,8.6,Deportes
+25,Zapatillas,4.1,1.5,8.4,Deportes
+26,Mat yoga,5.3,2.9,9.0,Deportes
+27,Cuerda,7.1,4.2,8.2,Deportes
+28,Botella,6.4,5.6,8.6,Deportes
+29,Guantes,6.5,4.5,6.4,Deportes
+30,Casco,7.3,5.0,8.5,Deportes
