@@ -1,9 +1,9 @@
 # AI_Project – Sistema de recomendación con GitHub Copilot
 
-**Asignatura:** Electivo de Tendencias del Sector Productivo y de Servicios
-**Actividad:** Actividad formativa – GitHub Copilot (Unidad 3, Semana 8)
-**Estudiante:** [Tu nombre completo]
-**Sección:** [Tu sección]
+- **Asignatura:** Electivo de Tendencias del Sector Productivo y de Servicios
+- **Actividad:** Actividad formativa – GitHub Copilot (Unidad 3, Semana 8)
+- **Estudiante:** Joel Villegas
+- **Docente:** Rodrigo Antonio Sepúlveda Retamal
 
 ## Descripción
 
@@ -17,18 +17,17 @@ En este proyecto se usó GitHub Copilot dentro de Visual Studio Code para crear 
 | `products.csv` | Dataset de ejemplo con 30 productos |
 | `requirements.txt` | Librerías necesarias |
 | `README.md` | Documentación del proceso |
+| `capturas/` | Capturas de pantalla del proceso |
 
 ## Proceso realizado
 
 ### 1. Creación de la cuenta en GitHub y activación de Copilot
 Ingresé a https://github.com, creé mi cuenta, validé el correo y luego activé GitHub Copilot en el plan gratuito (Copilot Free) desde la sección de precios.
 
-![Cuenta y Copilot](capturas/01_cuenta_copilot.png)
-
 ### 2. Creación del repositorio
-Desde el botón **New** creé el repositorio `AI_Project`, lo dejé público y agregué un archivo README, un `.gitignore` de Python y una licencia MIT.
+Desde el botón **New** creé el repositorio `AI_Project` y lo dejé público. Luego agregué el README y un `.gitignore` para Python.
 
-![Repositorio creado](capturas/02_repositorio.png)
+![Repositorio creado](capturas/01_repositorio.png)
 
 ### 3. Clonación del repositorio en Visual Studio Code
 Abrí Visual Studio Code y en la terminal integrada ejecuté:
@@ -38,12 +37,10 @@ git clone https://github.com/Joelitox826/AI_Project.git
 cd AI_Project
 ```
 
-![Clonación](capturas/03_clonar.png)
-
 ### 4. Creación del código con GitHub Copilot
 Creé el archivo `recommendation_system.py` y escribí comentarios describiendo lo que necesitaba (importar librerías, cargar datos, dividir el dataset, entrenar el modelo, etc.). Copilot fue sugiriendo el código línea a línea y yo aceptaba las sugerencias con la tecla **Tab**. Después revisé el código, corregí detalles y agregué una función para mostrar productos similares.
 
-![Copilot sugiriendo código](capturas/04_copilot.png)
+![Código del sistema de recomendación](capturas/02_codigo.png)
 
 ### 5. Ejecución del programa
 Instalé las librerías y ejecuté el programa:
@@ -61,7 +58,7 @@ Recommended Product (categoria): Tecnologia
 Productos similares: Monitor, Audifonos, Tablet
 ```
 
-![Ejecución](capturas/05_ejecucion.png)
+![Ejecución](capturas/03_ejecucion.png)
 
 ### 6. Commit y push a GitHub
 Subí los cambios con los siguientes comandos:
@@ -72,7 +69,7 @@ git commit -m "Add recommendation system example"
 git push -u origin main
 ```
 
-![Push](capturas/06_push.png)
+![Historial de commits](capturas/04_commits.png)
 
 ## Conclusión
 
